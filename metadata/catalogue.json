@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-thjms6950",
+  "source_url": "https://sarpur.is/is/collection/item/323045/",
+  "assembled_on": "2026-11-28",
+  "object": {
+    "title": "Munsturbók",
+    "museum": "Þjóðminjasafn Íslands",
+    "museum_no": "A: 6950; B: 1915-223",
+    "dates": "1776",
+    "year_from": "1776",
+    "year_to": "1776",
+    "people_on_record": "Gunnar Filippusson (14.1.1736 - 25.6.1805) Hlutinn gerði / Gefandi: Vigfúsína Vigfússdóttir (13.7.1894 - 20.02.1972) / Steinunn Járngerður Thorarensen (16.1.1836 - 5.2.1905) Notandi",
+    "material": "Pappír",
+    "dimensions": "31.5 x 20.3 cm",
+    "keywords": "Munsturbók",
+    "n_images": "0",
+    "record_id": "323045"
+  },
+  "overview": {
+    "catalogue_note": null
+  },
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "references": [
+    {
+      "citation_as_listed": "Handíðir horfinnar aldar. Sjónabók frá Skaftafelli Þjms. Þ. og Þ. Th. 116. Inngangur eftir Elsu E. Guðjónsson. Reykjavík, 1994",
+      "source_url": "https://sarpur.is/is/collection/item/323045/"
+    }
+  ],
+  "linked_records": [
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/sarpur/records.csv",
+      "role": "Source record snapshot in Sjónabók",
+      "record_id": "323045",
+      "retrieved_on": "2026-11-25"
+    },
+    {
+      "url": "https://github.com/HiDefTextiles/Sjonabok/blob/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/gallery/map/manuscripts.csv",
+      "role": "Sjónabók manuscript catalogue"
+    }
+  ],
+  "access_notes": [],
+  "manuscript_catalogue": {
+    "map_no": "4",
+    "id": "Þjms. 6950",
+    "who": "Gunnar Filippusson",
+    "when_label": "1776",
+    "when_start": "1776",
+    "when_end": "1776",
+    "date_on_record": "TRUE",
+    "where": "Sandhólaferja",
+    "place_type": "later owner / uncertain",
+    "country": "Iceland",
+    "repository": "Þjóðminjasafn Íslands",
+    "confidence": "medium",
+    "source": "Þjóðminjasafn Íslands/Sarpur; biographical/genealogical records"
+  },
+  "dataset_catalogue": {
+    "code": "Þjms. 6950",
+    "title": "Sjónabók · Þjms. 6950",
+    "author": "",
+    "place": "Sandhólaferja",
+    "year": "1776",
+    "holder": "Þjóðminjasafn Íslands",
+    "accession": "Þjms. 6950",
+    "rights": "Public-domain manuscript patterns",
+    "record_url": "https://sarpur.is/is/collection/item/323045/",
+    "status": "Digitised grids from the Sjónabók project"
+  },
+  "section_status": {
+    "provenance": "not_available_in_consulted_records",
+    "exhibition_history": "not_available_in_consulted_records",
+    "catalogue_raisonne": "not_available_in_consulted_records",
+    "references": "recorded"
+  }
+}
